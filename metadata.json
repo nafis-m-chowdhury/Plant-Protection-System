@@ -1,0 +1,6 @@
+{
+  "name": "PPS-X — Plant Protection System X",
+  "description": "Offline-first AI plant disease diagnostic, pest identification, microscopy, spectral/thermal health monitoring, soil analysis, and agricultural decision-support platform for Bangladesh crops.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

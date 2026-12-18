@@ -1,0 +1,38 @@
+{
+  "system": {
+    "name": "PPS-X",
+    "fullName": "Plant Protection System X",
+    "architecture": "laptop-centered-offline-first",
+    "region": "Bangladesh",
+    "databasePath": "data/ppsx.db",
+    "imageStorageRoot": "data/images",
+    "backupDir": "data/backups"
+  },
+  "hardware": {
+    "esp32": {
+      "board": "ESP32-WROOM-32 DevKit V1",
+      "interface": "USB-CDC Serial",
+      "baudRate": 115200,
+      "protocol": "PPSX-SERIAL-V1",
+      "sensors": ["SHT41", "DS3231", "DS18B20", "CAP_MOISTURE", "SOIL_PH", "SOIL_EC", "AS7341"]
+    },
+    "microscope": {
+      "interface": "USB UVC Camera",
+      "recommendedResolution": "1280x960",
+      "illumination": "Controlled LED Ring 5000K"
+    },
+    "thermal": {
+      "module": "MLX90640",
+      "resolution": "32x24",
+      "interface": "USB / I2C Bridge"
+    }
+  },
+  "scientificPolicy": {
+    "neverFabricateSensorReadings": true,
+    "neverFabricateModelPredictions": true,
+    "requireSpadCalibrationForChlorophyll": true,
+    "missingRainfallNeverZero": true,
+    "blockUnverifiedPredictionsFromTraining": true,
+    "noAutomatedPesticidePrescription": true
+  }
+}

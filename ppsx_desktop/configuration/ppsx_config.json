@@ -1,0 +1,19 @@
+{
+  "app_name": "PPS-X",
+  "version": "1.0.0",
+  "database_path": "data/ppsx_desktop.db",
+  "images_dir": "data/images",
+  "backups_dir": "data/backups",
+  "reports_dir": "data/reports",
+  "serial": {
+    "baud_rate": 115200,
+    "timeout_sec": 1.5
+  },
+  "scientific_policy": {
+    "never_fabricate_readings": true,
+    "never_fabricate_predictions": true,
+    "require_spad_calibration_for_chlorophyll": true,
+    "missing_rainfall_never_zero": true,
+    "no_automated_pesticide_prescription": true
+  }
+}
